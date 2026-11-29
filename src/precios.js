@@ -5,7 +5,7 @@ function calcularSubtotal(precioUnitario, cantidad) {
   return Number((precioUnitario * cantidad).toFixed(2));
 }
 
-function calcularTotalConIva(subtotal, tasaIva = 0.21) {
+function calcularTotalConIva(subtotal, tasaIva = 0.10) {
   if (subtotal < 0 || tasaIva < 0) {
     throw new Error("El subtotal y la tasa de IVA no pueden ser negativos");
   }
