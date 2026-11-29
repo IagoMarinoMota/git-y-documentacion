@@ -1,0 +1,28 @@
+{
+  "name": "git-y-documentacion",
+  "version": "1.0.0",
+  "description": "Proyecto mínimo en JavaScript para practicar flujo de trabajo con Git, revisión de cambios, protección de ramas, documentación automática y control de versiones sobre funciones de cálculo de precios e impuestos.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs": "jsdoc src/precios.js -d docs/api"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IagoMarinoMota/git-y-documentacion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IagoMarinoMota/git-y-documentacion/issues"
+  },
+  "homepage": "https://github.com/IagoMarinoMota/git-y-documentacion#readme",
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
+  }
+}
