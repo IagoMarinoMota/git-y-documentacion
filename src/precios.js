@@ -6,7 +6,7 @@ function calcularSubtotal(precioUnitario, cantidad) {
 }
 
 function calcularCuotaIva(baseImponible, tasaIva = 0.21) {
-  if (tasaIva < 0) {
+  if (baseImponible < 0 || tasaIva < 0) {
     throw new Error("La tasa de IVA no puede ser negativa");
   }
   return Number((baseImponible * tasaIva).toFixed(2));
