@@ -5,6 +5,13 @@ function calcularSubtotal(precioUnitario, cantidad) {
   return Number((precioUnitario * cantidad).toFixed(2));
 }
 
+function calcularCuotaIva(baseImponible, tasaIva = 0.21) {
+  if (tasaIva < 0) {
+    throw new Error("La tasa de IVA no puede ser negativa");
+  }
+  return Number((baseImponible * tasaIva).toFixed(2));
+}
+
 function calcularTotalConIva(subtotal, tasaIva = 0.21) {
   if (subtotal < 0 || tasaIva < 0) {
     throw new Error("El subtotal y la tasa de IVA no pueden ser negativos");
@@ -23,4 +30,9 @@ function aplicarDescuento(importe, porcentajeDescuento) {
   return Number((importe * factor).toFixed(2));
 }
 
-module.exports = { calcularSubtotal, calcularTotalConIva, aplicarDescuento };
+module.exports = {
+  calcularSubtotal,
+  calcularCuotaIva,
+  calcularTotalConIva,
+  aplicarDescuento
+};
