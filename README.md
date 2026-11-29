@@ -12,7 +12,7 @@ git clone git@github.com:TU_USUARIO/git-y-documentacion.git
 cd git-y-documentacion
 npm install
 Uso
-const { calcularSubtotal, calcularTotalConIva, aplicarDescuento } = require("./src/precios");
+const { calcularSubtotal, calcularCuotaIva, calcularTotalConIva, aplicarDescuento } = require("./src/precios");
 
 const subtotal = calcularSubtotal(24.5, 2);
 const importeConDescuento = aplicarDescuento(subtotal, 10);
