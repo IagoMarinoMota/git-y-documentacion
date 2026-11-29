@@ -16,7 +16,7 @@ function calcularTotalConIva(subtotal, tasaIva = 0.21) {
   if (subtotal < 0 || tasaIva < 0) {
     throw new Error("El subtotal y la tasa de IVA no pueden ser negativos");
   }
-  return Number((subtotal * (1 + tasaIva)).toFixed(2));
+  return Number((subtotal + calcularCuotaIva(subtotal, tasaIva)).toFixed(2));
 }
 
 function aplicarDescuento(importe, porcentajeDescuento) {
